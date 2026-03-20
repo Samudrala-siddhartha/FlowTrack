@@ -1,11 +1,41 @@
-<div align="center">
+# FlowTrack - MVP Android App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Auto-track UPI expenses via SMS.
 
-  <h1>Built with AI Studio</h2>
+## Setup Instructions
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. **Prerequisites**:
+   - Flutter SDK installed.
+   - Android Studio / VS Code with Flutter extensions.
+   - An Android device or emulator.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+2. **Installation**:
+   ```bash
+   # Clone or copy the files into a new flutter project
+   flutter create flow_track
+   # Copy the provided lib/, android/, and pubspec.yaml into the project
+   ```
 
-</div>
+3. **Get Dependencies**:
+   ```bash
+   flutter pub get
+   ```
+
+4. **Generate Hive Adapters** (Optional, as .g.dart is provided):
+   ```bash
+   flutter pub run build_runner build --delete-conflicting-outputs
+   ```
+
+5. **Run the App**:
+   ```bash
+   flutter run
+   ```
+
+## Features
+- **SMS Tracking**: Automatically reads transaction SMS.
+- **Local Storage**: Uses Hive for fast, offline data management.
+- **Privacy**: No data leaves the device.
+- **Insights**: View daily spending and recent transactions.
+
+## Permissions
+- **READ_SMS**: Required to parse transaction messages.
